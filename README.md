@@ -1,6 +1,6 @@
 # 🕵️ ft_malcolm 
 
-(42 São Paulo)
+![42 São Paulo](https://img.shields.io/badge/42-São_Paulo-black)
 
 Available in: [🇺🇸 English](README.en.md)
 
