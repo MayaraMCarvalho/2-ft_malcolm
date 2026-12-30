@@ -5,6 +5,7 @@
 Available in: [🇺🇸 English](README.en.md)
 
 ![Static Badge](https://img.shields.io/badge/C-c?style=plastic&label=Linguagem)
+![Status](https://img.shields.io/badge/Status-Done-green)
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/039a1079-c4dc-4d3a-8b57-c81b7a541d52" alt="common_coren" width="200">
